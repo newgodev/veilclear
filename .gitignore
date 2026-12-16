@@ -1,0 +1,10 @@
+out/
+cache/
+broadcast/
+.env
+.env.*
+web/node_modules/
+web/dist/
+demo/
+*.log
+dependencies/
