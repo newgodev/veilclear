@@ -7,7 +7,7 @@ import {VeilClear} from "../src/VeilClear.sol";
 contract DeployVeilClear is Script {
     // Official Zama BSC Testnet (chainId 97) contracts
     address constant BSC_TESTNET_CUSDC_MOCK = 0xbD875FBC6048461f703691793049Da082CeF9e78;
-    address constant BSC_TESTNET_USDC_MOCK = 0xf468c93b4f9c5fc72698d0674b7c5c61ced124dc;
+    address constant BSC_TESTNET_USDC_MOCK = 0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC;
 
     function run() external returns (VeilClear deployed) {
         uint256 pk = vm.envUint("PRIVATE_KEY");
