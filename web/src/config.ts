@@ -6,7 +6,7 @@ export const BSC_TESTNET = {
   explorer: 'https://testnet.bscscan.com',
   relayerUrl: 'https://relayer.testnet.zama.org',
   contracts: {
-    veilClear: '0x0000000000000000000000000000000000000000', // Updated post-deploy
+    veilClear: '0xd782C2Da3c6153Ba4c55Fa001ef191C823dEDf82', // Live BSC Testnet (chainId 97)
     cUSDCMock: '0xbD875FBC6048461f703691793049Da082CeF9e78',
     USDCMock: '0xf468c93b4f9c5fc72698d0674b7c5c61ced124dc',
     registry: '0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43',
